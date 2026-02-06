@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #1b1d22;
+  --surface: #22252b;
+  --surface2: #2a2f37;
+  --border: #2f343c;
+  --text: #e4e6eb;
+  --muted: #a7adb5;
+  --accent: #4b8bff;
+  --hover: #313741;
+}
+
+* {
+  scrollbar-color: #1f2937 #0b1220;
+}
+
+.drag {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+body {
+  font-family: "Segoe UI", "Noto Sans", system-ui, sans-serif;
+  background: var(--bg);
+}
